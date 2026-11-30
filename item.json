@@ -1,34 +1,31 @@
 {
-  "generated": "2026-11-29T18:13:25Z",
-  "id": "recetcWeh7vFhzDSk",
-  "text": "There's a war goin' on outside, no man is safe from\nYou could run, but you can't hide forever\nFrom these streets that we done took.",
-  "type": "lyric",
-  "attribution": "Mobb Deep",
-  "source": "Survival of the Fittest",
-  "album": "The Infamous",
-  "year": null,
+  "generated": "2026-11-30T22:51:32Z",
+  "id": "reclrmMSXKNwCaTfn",
+  "text": "I'm gonna make him an offer he can't refuse.",
+  "type": "dialogue",
+  "attribution": "Vito Corleone",
+  "source": "The Godfather",
+  "album": "",
+  "year": 1972,
   "note": "",
   "expansion": {
-    "source_name": "Genius",
-    "source_url": "https://genius.com/Mobb-deep-survival-of-the-fittest-lyrics",
+    "source_name": "TMDB",
+    "source_url": "https://www.themoviedb.org/movie/238",
     "meta": {
-      "title": "Survival of the Fittest",
-      "artist": "Mobb Deep",
-      "album": "The Infamous",
-      "released": "April 25, 1995",
-      "producers": [
-        "Mobb Deep"
+      "title": "The Godfather",
+      "released": "1972",
+      "lead_label": "Directed by",
+      "leads": [
+        "Francis Ford Coppola"
       ],
-      "writers": [
-        "Havoc",
-        "Prodigy"
+      "genres": [
+        "Drama",
+        "Crime"
       ],
-      "url": "https://genius.com/Mobb-deep-survival-of-the-fittest-lyrics"
+      "url": "https://www.themoviedb.org/movie/238"
     },
     "body": [
-      "Immediately, Prodigy sets a serious tone by establishing that where he is from is a world of conflict and that everybody in this world is a potential victim.",
-      "Amid this chaos, Mobb Deep has made a name for themselves in the streets and the rap game.",
-      "Here’s what Prodigy has said about this line in an Interview with XXL:"
+      "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge."
     ]
   }
 }
