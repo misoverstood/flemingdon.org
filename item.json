@@ -1,33 +1,12 @@
 {
-  "generated": "2026-12-02T07:12:19Z",
-  "id": "rec3RO9mUXJLt7zqd",
-  "text": "It was a bright cold day in April, and the clocks were striking thirteen.",
-  "type": "passage",
-  "attribution": "George Orwell",
-  "source": "1984",
+  "generated": "2026-12-03T11:59:32Z",
+  "id": "rec9vlOzExnHfwk4o",
+  "text": "Tiocfaidh ár lá, get the Brits out lad!",
+  "type": "lyric",
+  "attribution": "Kneecap",
+  "source": "H.O.O.D.",
   "album": "",
-  "year": 1949,
+  "year": 2019,
   "note": "",
-  "expansion": {
-    "source_name": "Open Library",
-    "source_url": "https://openlibrary.org/works/OL1168083W",
-    "meta": {
-      "title": "1984",
-      "authors": [
-        "George Orwell"
-      ],
-      "published": null,
-      "subjects": [
-        "futurology",
-        "censorship",
-        "surveillance",
-        "rebels"
-      ],
-      "url": "https://openlibrary.org/works/OL1168083W"
-    },
-    "body": [
-      "One of the most celebrated classics of the twentieth century, this cautionary tale of a man trapped under the gaze of an authoritarian state is more relevant now than ever before. Winston Smith works in the Ministry of Truth-or Minitrue as it is called in Newspeak-where he alters newspapers and reports to follow the arbitrary dictates of Big Brother's propaganda. Beneath his outward conformity, however, Winston dreams of sharing his treasonable thoughts and breaking through the loneliness in which he lives. Thus, he takes his first dangerous steps, writing a diary of his doubts and then falling in love with a woman of the Party, the beautiful and brave Julia. They know their love is doomed, but Julia says, \"They can make you say anything-anything-but they can't make you believe it.\" But in Oceania, there is no possibility of solidarity, rebellion, or love-and the Party can reach anywhere.",
-      "1984 is one of the greatest political novels of the last century, capable of shaking our conscience with its visionary nature. It is both a denunciation of totalitarianism and a strenuous defense of individual integrity. The entire novel focuses on the contradictions of power, the conflict between the individual and society, and the deceptions of utopia. Never before, in the age of the Internet, has it been so surprisingly relevant."
-    ]
-  }
+  "expansion": null
 }
