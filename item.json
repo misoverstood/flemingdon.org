@@ -1,12 +1,31 @@
 {
-  "generated": "2026-12-04T18:17:55Z",
-  "id": "rechRXYqG7Rxa6viJ",
-  "text": "Free to be radical. Radical enough to be free.",
-  "type": "quote",
-  "attribution": "",
-  "source": "",
+  "generated": "2026-12-05T18:22:08Z",
+  "id": "recsnzI9hmK7wSkLi",
+  "text": "We’re building something here, detective. We’re building it from scratch. All the pieces matter.",
+  "type": "dialogue",
+  "attribution": "Lester Freamon",
+  "source": "The Wire",
   "album": "",
   "year": null,
-  "note": "",
-  "expansion": null
+  "note": "S1.E6 — The Wire",
+  "expansion": {
+    "source_name": "TMDB",
+    "source_url": "https://www.themoviedb.org/tv/1438",
+    "meta": {
+      "title": "The Wire",
+      "released": "2002",
+      "lead_label": "Created by",
+      "leads": [
+        "David Simon"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "url": "https://www.themoviedb.org/tv/1438"
+    },
+    "body": [
+      "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated."
+    ]
+  }
 }
