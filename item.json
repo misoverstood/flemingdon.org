@@ -1,31 +1,35 @@
 {
-  "generated": "2026-12-06T18:10:15Z",
-  "id": "recHSeFM9SwC7OSZL",
-  "text": "You gonna help, huh? You gonna look out for me? You gonna look out for me, Sergeant Carver? You mean it? You gonna look out for me? You promise? You got my back, huh?",
-  "type": "dialogue",
-  "attribution": "Randy Wagstaff",
-  "source": "The Wire",
-  "album": "",
+  "generated": "2026-12-07T23:12:52Z",
+  "id": "reckTW3r8HE9A9Se5",
+  "text": "But, uh—a thug changes, and love changes\nAnd best friends become strangers (Word up).",
+  "type": "lyric",
+  "attribution": "Nas",
+  "source": "The Message",
+  "album": "It Was Written",
   "year": null,
-  "note": "S4.E12 — That’s Got His Own",
+  "note": "",
   "expansion": {
-    "source_name": "TMDB",
-    "source_url": "https://www.themoviedb.org/tv/1438",
+    "source_name": "Genius",
+    "source_url": "https://genius.com/Nas-the-message-lyrics",
     "meta": {
-      "title": "The Wire",
-      "released": "2002",
-      "lead_label": "Created by",
-      "leads": [
-        "David Simon"
+      "title": "The Message",
+      "artist": "Nas",
+      "album": "It Was Written",
+      "released": "July 2, 1996",
+      "producers": [
+        "Poke",
+        "Tone",
+        "Trackmasters"
       ],
-      "genres": [
-        "Crime",
-        "Drama"
+      "writers": [
+        "Nas",
+        "Tone"
       ],
-      "url": "https://www.themoviedb.org/tv/1438"
+      "url": "https://genius.com/Nas-the-message-lyrics"
     },
     "body": [
-      "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated."
+      "This line is about love, envy, and betrayal and how pride and egos get in the way of important relationships. Change in everything is inevitable – everyone and everything eventually changes.",
+      "This could be another subliminal shot (here and here) at Biggie. They were once friends before Biggie blew up with Ready To Die. They were busting freestyles in concerts, and a few pics of them together. They did somewhat become strangers even after the source awards where people claim Nas was angry Biggie won all of the awards. Nas also said that he hadn’t heard or talked to Biggie since Ready To Die until after he released It Was Written that this record was featured on."
     ]
   }
 }
