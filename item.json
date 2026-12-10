@@ -1,31 +1,12 @@
 {
-  "generated": "2026-12-08T21:32:04Z",
-  "id": "recQwHilQw1okeM1d",
-  "text": "Never pick a fight with someone who buys ink by the barrel.",
-  "type": "dialogue",
-  "attribution": "Daniel Phelan",
-  "source": "The Wire",
-  "album": "",
-  "year": null,
-  "note": "S5.E6 — The Dickensian Aspect",
-  "expansion": {
-    "source_name": "TMDB",
-    "source_url": "https://www.themoviedb.org/tv/1438",
-    "meta": {
-      "title": "The Wire",
-      "released": "2002",
-      "lead_label": "Created by",
-      "leads": [
-        "David Simon"
-      ],
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "url": "https://www.themoviedb.org/tv/1438"
-    },
-    "body": [
-      "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated."
-    ]
-  }
+  "generated": "2026-12-10T00:19:12Z",
+  "id": "recwZhmubU8WuEMxA",
+  "text": "I was known for snappin' when I chat before the app",
+  "type": "lyric",
+  "attribution": "Drake",
+  "source": "No Friends In The Industry",
+  "album": "Certified Lover Boy",
+  "year": 2021,
+  "note": "",
+  "expansion": null
 }
