@@ -1,12 +1,31 @@
 {
-  "generated": "2026-12-10T00:19:12Z",
-  "id": "recwZhmubU8WuEMxA",
-  "text": "I was known for snappin' when I chat before the app",
-  "type": "lyric",
-  "attribution": "Drake",
-  "source": "No Friends In The Industry",
-  "album": "Certified Lover Boy",
-  "year": 2021,
-  "note": "",
-  "expansion": null
+  "generated": "2026-12-11T02:51:20Z",
+  "id": "recBBJ6jtETrKMafX",
+  "text": "Man, money ain’t got no owners, only spenders.",
+  "type": "dialogue",
+  "attribution": "Omar Little",
+  "source": "The Wire",
+  "album": "",
+  "year": null,
+  "note": "S4.E4 — Refugees",
+  "expansion": {
+    "source_name": "TMDB",
+    "source_url": "https://www.themoviedb.org/tv/1438",
+    "meta": {
+      "title": "The Wire",
+      "released": "2002",
+      "lead_label": "Created by",
+      "leads": [
+        "David Simon"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "url": "https://www.themoviedb.org/tv/1438"
+    },
+    "body": [
+      "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated."
+    ]
+  }
 }
