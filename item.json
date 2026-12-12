@@ -1,31 +1,23 @@
 {
-  "generated": "2026-12-11T02:51:20Z",
-  "id": "recBBJ6jtETrKMafX",
-  "text": "Man, money ain’t got no owners, only spenders.",
-  "type": "dialogue",
-  "attribution": "Omar Little",
-  "source": "The Wire",
+  "generated": "2026-12-12T02:47:39Z",
+  "id": "recN22ou0vYFTM6dk",
+  "text": "Everybody want to know what I would do if I didn't win... I guess we'll never know.",
+  "type": "quote",
+  "attribution": "Kanye West",
+  "source": "",
   "album": "",
-  "year": null,
-  "note": "S4.E4 — Refugees",
+  "year": 2005,
+  "note": "",
   "expansion": {
-    "source_name": "TMDB",
-    "source_url": "https://www.themoviedb.org/tv/1438",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Kanye_West",
     "meta": {
-      "title": "The Wire",
-      "released": "2002",
-      "lead_label": "Created by",
-      "leads": [
-        "David Simon"
-      ],
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "url": "https://www.themoviedb.org/tv/1438"
+      "title": "Kanye West",
+      "subtitle": "American rapper and producer (born 1977)",
+      "url": "https://en.wikipedia.org/wiki/Kanye_West"
     },
     "body": [
-      "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated."
+      "Ye is an American rapper, songwriter, and record producer. He has been listed among the greatest rappers of all time and referred to as one of the most prominent figures in hip-hop. His music, characterized by frequent stylistic shifts, has been credited with facilitating the emergence of rappers who did not conform to gangsta rap conventions. He is also known for his controversial public persona, including his polarizing cultural and political commentary."
     ]
   }
 }
