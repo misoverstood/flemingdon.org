@@ -144,16 +144,42 @@ def normalise(record):
 
 # ----------------------------------------------------------------- picking
 
+TYPES = ("lyric", "dialogue", "quote", "passage")
+
+
+def missing(e):
+    """Why a row isn't ready to publish, or None if it is.
+
+    Attribution is optional: an unattributed quote is fine. What's required is
+    enough for the page to say what the line is and where it came from.
+    """
+    if e["type"] not in TYPES:
+        return "type is '{}', expected one of {}".format(e["type"], ", ".join(TYPES))
+    if e["type"] == "lyric" and not (e["source"] or e["genius_id"]):
+        return "lyric with no source (song title) or genius_id"
+    if e["type"] == "dialogue" and not (e["source"] or e["tmdb_id"]):
+        return "dialogue with no source (film or show) or tmdb_id"
+    if e["type"] == "passage" and not (e["source"] or e["openlibrary_id"]):
+        return "passage with no source (book title) or openlibrary_id"
+    return None
+
+
 def eligible(entries):
-    live, blank, skipped = [], 0, 0
+    live, blank, skipped, held = [], 0, 0, 0
     for e in entries:
         if not e["text"]:
             blank += 1
         elif e["skip"]:
             skipped += 1
         else:
-            live.append(e)
-    log("entries: {} live, {} skipped, {} blank".format(len(live), skipped, blank))
+            reason = missing(e)
+            if reason:
+                held += 1
+                log("  held back, {}: {}".format(reason, e["text"][:40]))
+            else:
+                live.append(e)
+    log("entries: {} live, {} skipped, {} blank, {} held back".format(
+        len(live), skipped, blank, held))
     return live
 
 
