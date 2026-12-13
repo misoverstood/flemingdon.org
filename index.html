@@ -36,7 +36,7 @@
 
     --ink:        #17140f;
     --ink-soft:   #4a453c;
-    --ink-faint:  #8b8478;
+    --ink-faint:  #7a7469;  /* 4.56:1 on paper, meets WCAG AA */
     --rule:       #e2dccd;
     --paper:      #fffdf7;
     --accent:     #46654e;
@@ -51,7 +51,7 @@
     :root:not([data-theme="light"]) {
       --ink:       #f0ebe0;
       --ink-soft:  #b8b1a3;
-      --ink-faint: #7f786c;
+      --ink-faint: #857e72;  /* 4.65:1 on paper, meets WCAG AA */
       --rule:      #33302a;
       --paper:     #14120e;
       --accent:    #9dbfa3;
@@ -194,8 +194,6 @@
   }
 
   footer a:hover { color: var(--accent); border-bottom-color: var(--accent); }
-
-  .credits { opacity: 0.8; }
 
   .ring { margin-top: 0.9rem; line-height: 2.1; }
   .ring a { white-space: nowrap; }
