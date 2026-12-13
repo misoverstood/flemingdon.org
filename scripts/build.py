@@ -185,7 +185,8 @@ def flatten(text):
     text = text.replace("\u2019", "'").replace("\u2018", "'")
     text = text.replace("\u201c", '"').replace("\u201d", '"')
     text = text.replace("\u2014", " ").replace("\u2013", " ")
-    text = re.sub(r"[^a-z0-9 ]+", " ", text.lower())
+    # Keep letters and digits in any script; drop punctuation and underscores.
+    text = re.sub(r"[\W_]+", " ", text.casefold())
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -262,27 +263,37 @@ def find_genius_song(entry, auth):
     artist = flatten(entry["attribution"])
     title = flatten(entry["source"])
 
-    best = None
+    if not title:
+        log("  no genius_id and no source title, so a search match can't be trusted")
+        return None
+
+    # A match needs the song title, and the artist too when one is given.
+    # Whole-word containment, so "Hi" can't match inside "Hit 'Em Up".
+    def contains(haystack, needle):
+        return " {} ".format(needle) in " {} ".format(haystack)
+
+    match = None
     for hit in hits:
         r = hit.get("result", {}) or {}
         full = r.get("full_title") or r.get("title") or ""
         if any(n in full.lower() for n in GENIUS_NOISE):
             continue
+        if not contains(flatten(r.get("title")), title):
+            continue
+        if artist:
+            names = [(r.get("primary_artist") or {}).get("name")]
+            names += [a.get("name") for a in (r.get("featured_artists") or []) if isinstance(a, dict)]
+            if not any(contains(flatten(n), artist) for n in names if n):
+                continue
+        # Genius orders hits by relevance, so the first that passes wins.
+        match = r
+        break
 
-        score = 0
-        if title and title in flatten(r.get("title")):
-            score += 2
-        if artist and artist in flatten((r.get("primary_artist") or {}).get("name")):
-            score += 2
-        # Genius orders by relevance, so keep that as the tiebreaker.
-        if best is None or score > best[0]:
-            best = (score, r)
-
-    if not best or best[0] == 0:
-        log("  genius search for '{}' found nothing convincing".format(terms))
+    if not match:
+        log("  genius search for '{}' found no hit matching both title and artist".format(terms))
         return None
 
-    r = best[1]
+    r = match
     log("  no genius_id, matched by search: {} (id {})".format(
         r.get("full_title"), r.get("id")))
     return str(r.get("id"))
