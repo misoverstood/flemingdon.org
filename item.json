@@ -1,30 +1,35 @@
 {
-  "generated": "2026-12-15T06:58:59Z",
-  "id": "recNkzOMRo75Er3tU",
-  "text": "This is the worst.",
-  "type": "dialogue",
-  "attribution": "Michael Scott",
-  "source": "The Office",
-  "album": "",
-  "year": 2006,
+  "generated": "2026-12-16T04:30:52Z",
+  "id": "rec8q5o6u8qdJQR4w",
+  "text": "I switched my motto; instead of sayin', \"Fuck tomorrow!\"\nThat buck that bought a bottle could've struck the lotto.",
+  "type": "lyric",
+  "attribution": "Nas",
+  "source": "Life’s a Bitch",
+  "album": "Illmatic",
+  "year": 1994,
   "note": "",
   "expansion": {
-    "source_name": "TMDB",
-    "source_url": "https://www.themoviedb.org/tv/2316",
+    "source_name": "Genius",
+    "source_url": "https://genius.com/Nas-lifes-a-bitch-lyrics",
     "meta": {
-      "title": "The Office",
-      "released": "2005",
-      "lead_label": "Created by",
-      "leads": [
-        "Greg Daniels"
+      "title": "Life’s a Bitch",
+      "artist": "Nas",
+      "album": "Illmatic",
+      "released": "April 19, 1994",
+      "producers": [
+        "L.E.S."
       ],
-      "genres": [
-        "Comedy"
+      "writers": [
+        "AZ",
+        "Nas",
+        "Oliver Scott",
+        "Olu Dara"
       ],
-      "url": "https://www.themoviedb.org/tv/2316"
+      "url": "https://genius.com/Nas-lifes-a-bitch-lyrics"
     },
     "body": [
-      "The everyday lives of office employees in the Scranton, Pennsylvania branch of the fictional Dunder Mifflin Paper Company."
+      "Nas has gotten wiser with age; he used to spend money for immediate pleasures like getting drunk, now he thinks it best to plan for the future.",
+      "Instead of wasting money, he realizes every dollar could be saved or invested. Although participating in the lottery doesn’t seem like a sign of maturity, Nas is simply using this image as a metaphor for his growth. It all connects to the theme established at the beginning of this verse–the reverence for being alive."
     ]
   }
 }
