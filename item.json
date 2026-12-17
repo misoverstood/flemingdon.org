@@ -1,31 +1,27 @@
 {
-  "generated": "2026-12-16T19:37:07Z",
-  "id": "recQEoYrAy3FaZLmP",
-  "text": "The game is rigged, but you cannot lose if you do not play.",
-  "type": "dialogue",
-  "attribution": "Marla Daniels",
-  "source": "The Wire",
+  "generated": "2026-12-17T16:00:34Z",
+  "id": "recSOJSPs8TxEH43o",
+  "text": "One day, when it's safe, when there's no personal downside to calling a thing what it is, when it's too late to hold anyone accountable, everyone will have always been against this.",
+  "type": "passage",
+  "attribution": "Omar El Akkad",
+  "source": "One Day, Everyone Will Have Always Been Against This",
   "album": "",
-  "year": null,
-  "note": "S1.E2 — The Detail",
+  "year": 2025,
+  "note": "",
   "expansion": {
-    "source_name": "TMDB",
-    "source_url": "https://www.themoviedb.org/tv/1438",
+    "source_name": "Open Library",
+    "source_url": "https://openlibrary.org/works/OL42395464W",
     "meta": {
-      "title": "The Wire",
-      "released": "2002",
-      "lead_label": "Created by",
-      "leads": [
-        "David Simon"
+      "title": "One Day, Everyone Will Have Always Been Against This",
+      "authors": [
+        "Omar El Akkad"
       ],
-      "genres": [
-        "Crime",
-        "Drama"
+      "published": null,
+      "subjects": [
+        "Political science"
       ],
-      "url": "https://www.themoviedb.org/tv/1438"
+      "url": "https://openlibrary.org/works/OL42395464W"
     },
-    "body": [
-      "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated."
-    ]
+    "body": []
   }
 }
