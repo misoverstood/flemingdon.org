@@ -1,27 +1,31 @@
 {
-  "generated": "2026-12-17T16:00:34Z",
-  "id": "recSOJSPs8TxEH43o",
-  "text": "One day, when it's safe, when there's no personal downside to calling a thing what it is, when it's too late to hold anyone accountable, everyone will have always been against this.",
-  "type": "passage",
-  "attribution": "Omar El Akkad",
-  "source": "One Day, Everyone Will Have Always Been Against This",
+  "generated": "2026-12-18T15:55:21Z",
+  "id": "recBxMhDEZukvhrGl",
+  "text": "Don’t believe we met. Proposition Joe. You ever steal from me, I’ll kill your whole family.",
+  "type": "dialogue",
+  "attribution": "Proposition Joe",
+  "source": "The Wire",
   "album": "",
-  "year": 2025,
-  "note": "",
+  "year": null,
+  "note": "S1.E10 — The Cost",
   "expansion": {
-    "source_name": "Open Library",
-    "source_url": "https://openlibrary.org/works/OL42395464W",
+    "source_name": "TMDB",
+    "source_url": "https://www.themoviedb.org/tv/1438",
     "meta": {
-      "title": "One Day, Everyone Will Have Always Been Against This",
-      "authors": [
-        "Omar El Akkad"
+      "title": "The Wire",
+      "released": "2002",
+      "lead_label": "Created by",
+      "leads": [
+        "David Simon"
       ],
-      "published": null,
-      "subjects": [
-        "Political science"
+      "genres": [
+        "Crime",
+        "Drama"
       ],
-      "url": "https://openlibrary.org/works/OL42395464W"
+      "url": "https://www.themoviedb.org/tv/1438"
     },
-    "body": []
+    "body": [
+      "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated."
+    ]
   }
 }
