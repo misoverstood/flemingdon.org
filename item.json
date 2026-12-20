@@ -1,31 +1,23 @@
 {
-  "generated": "2026-12-19T15:08:47Z",
-  "id": "recWtDWearpRTDJiB",
-  "text": "We ain’t gotta dream no more, man. We got real shit. Real estate we can touch.",
-  "type": "dialogue",
-  "attribution": "Stringer Bell",
-  "source": "The Wire",
+  "generated": "2026-12-20T15:24:58Z",
+  "id": "rec5HOBRXqMWH6TxU",
+  "text": "The fish,\nEven in the fisherman's net,\nStill carries,\nThe smell of the sea.",
+  "type": "quote",
+  "attribution": "Mourid Barghouti",
+  "source": "",
   "album": "",
   "year": null,
-  "note": "S3.E11 — Middle Ground",
+  "note": "",
   "expansion": {
-    "source_name": "TMDB",
-    "source_url": "https://www.themoviedb.org/tv/1438",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Mourid_Barghouti",
     "meta": {
-      "title": "The Wire",
-      "released": "2002",
-      "lead_label": "Created by",
-      "leads": [
-        "David Simon"
-      ],
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "url": "https://www.themoviedb.org/tv/1438"
+      "title": "Mourid Barghouti",
+      "subtitle": "Palestinian poet and writer (1944–2021)",
+      "url": "https://en.wikipedia.org/wiki/Mourid_Barghouti"
     },
     "body": [
-      "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated."
+      "Mourid Barghouti was a Palestinian poet and writer."
     ]
   }
 }
