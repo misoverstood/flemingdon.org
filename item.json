@@ -1,32 +1,32 @@
 {
-  "generated": "2026-12-23T16:50:08Z",
-  "id": "recWxU48qXJ2pgW2T",
-  "text": "It gets easier. Every day it gets a little easier. But you gotta do it every day —that’s the hard part. But it does get easier.",
+  "generated": "2026-12-24T16:48:54Z",
+  "id": "recenpqjCwVoSHnJz",
+  "text": "How did you know you could do that? I just never thought I couldn't.",
   "type": "dialogue",
-  "attribution": "BoJack Horseman",
-  "source": "BoJack Horseman",
+  "attribution": "Lightning McQueen",
+  "source": "Cars 3",
   "album": "",
-  "year": 2015,
+  "year": 2017,
   "note": "",
   "expansion": {
     "source_name": "TMDB",
-    "source_url": "https://www.themoviedb.org/tv/61222",
+    "source_url": "https://www.themoviedb.org/movie/260514",
     "meta": {
-      "title": "BoJack Horseman",
-      "released": "2014",
-      "lead_label": "Created by",
+      "title": "Cars 3",
+      "released": "2017",
+      "lead_label": "Directed by",
       "leads": [
-        "Raphael Bob-Waksberg"
+        "Brian Fee"
       ],
       "genres": [
         "Animation",
-        "Comedy",
-        "Drama"
+        "Drama",
+        "Family"
       ],
-      "url": "https://www.themoviedb.org/tv/61222"
+      "url": "https://www.themoviedb.org/movie/260514"
     },
     "body": [
-      "Meet the most beloved sitcom horse of the '90s, 20 years later. He's a curmudgeon with a heart of...not quite gold...but something like gold. Copper?"
+      "Blindsided by a new generation of blazing-fast racers, the legendary Lightning McQueen finds himself pushed to the brink—and suddenly, the champion who once ruled the track is fighting just to stay in the race. With his career hanging in the balance, McQueen must turn to an ambitious young race technician with a plan of her own, draw strength from the legacy of the late Fabulous Hudson Hornet, and risk everything on one last shot at glory."
     ]
   }
 }
