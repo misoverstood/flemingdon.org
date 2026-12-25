@@ -1,32 +1,12 @@
 {
-  "generated": "2026-12-24T16:48:54Z",
-  "id": "recenpqjCwVoSHnJz",
-  "text": "How did you know you could do that? I just never thought I couldn't.",
-  "type": "dialogue",
-  "attribution": "Lightning McQueen",
-  "source": "Cars 3",
+  "generated": "2026-12-25T16:48:35Z",
+  "id": "recCFqguy3KOsXSvh",
+  "text": "A broad brush is going to miss the details.",
+  "type": "quote",
+  "attribution": "",
+  "source": "",
   "album": "",
-  "year": 2017,
+  "year": null,
   "note": "",
-  "expansion": {
-    "source_name": "TMDB",
-    "source_url": "https://www.themoviedb.org/movie/260514",
-    "meta": {
-      "title": "Cars 3",
-      "released": "2017",
-      "lead_label": "Directed by",
-      "leads": [
-        "Brian Fee"
-      ],
-      "genres": [
-        "Animation",
-        "Drama",
-        "Family"
-      ],
-      "url": "https://www.themoviedb.org/movie/260514"
-    },
-    "body": [
-      "Blindsided by a new generation of blazing-fast racers, the legendary Lightning McQueen finds himself pushed to the brink—and suddenly, the champion who once ruled the track is fighting just to stay in the race. With his career hanging in the balance, McQueen must turn to an ambitious young race technician with a plan of her own, draw strength from the legacy of the late Fabulous Hudson Hornet, and risk everything on one last shot at glory."
-    ]
-  }
+  "expansion": null
 }
