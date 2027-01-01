@@ -1,12 +1,31 @@
 {
-  "generated": "2026-12-31T17:28:48Z",
-  "id": "rec1Oz1bpYvXAQ0j3",
-  "text": "I'm mouthwash, 'cause if I was on the floor, I'd swish (Fluoride, fluoride, swish).",
-  "type": "lyric",
-  "attribution": "Eminem",
-  "source": "The Adventures of Moon Man & Slim Shady",
-  "album": "The Adventures of Moon Man & Slim Shady",
-  "year": 2020,
-  "note": "",
-  "expansion": null
+  "generated": "2027-01-01T17:40:24Z",
+  "id": "recUndA22XuLYgKWS",
+  "text": "Lesson here, ‘Bey: You come at the king, you best not miss.",
+  "type": "dialogue",
+  "attribution": "Omar Little",
+  "source": "The Wire",
+  "album": "",
+  "year": null,
+  "note": "S1.E8 — Lessons",
+  "expansion": {
+    "source_name": "TMDB",
+    "source_url": "https://www.themoviedb.org/tv/1438",
+    "meta": {
+      "title": "The Wire",
+      "released": "2002",
+      "lead_label": "Created by",
+      "leads": [
+        "David Simon"
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "url": "https://www.themoviedb.org/tv/1438"
+    },
+    "body": [
+      "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated."
+    ]
+  }
 }
